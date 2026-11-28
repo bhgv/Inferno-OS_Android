@@ -28,6 +28,17 @@ static const char *runtimefiles[] = { // Minimum phone desktop entry points, not
 	"dis/sh/std.dis", // Toolbar startup shell builtins.
 	"fonts/ttf/FantasqueSansMono-Regular.ttf", // Default bundled command-line font.
 #if INFERNO_AWM_RUNTIME
+#if defined(__arm__)
+	"dis/wm/deb.dis",
+	"dis/wm/debdata.dis",
+	"dis/wm/debsrc.dis",
+	"dis/lib/debug.dis",
+	"dis/lib/dialog.dis",
+	"dis/lib/readdir.dis",
+	"dis/lib/selectfile.dis",
+	"dis/lib/tabs.dis",
+	"icons/tk/vitabig.png",
+#else
 	"dis/wm/awmpanel-keyboard.dis",
 	"dis/wm/awmpanel-history.dis",
 	"dis/wm/awmsh-history.dis",
@@ -38,6 +49,7 @@ static const char *runtimefiles[] = { // Minimum phone desktop entry points, not
 	"dis/wm/awmcalc.dis",
 	"dis/wm/awmfiles.dis",
 	"dis/wm/help.dis",
+#endif
 	"man/1/INDEX",
 	"man/2/INDEX",
 #endif

@@ -27,8 +27,11 @@ options to produce just the shared library. Add `--awm-runner qemu-arm` for
 `armeabi-v7a` or `--awm-runner qemu-aarch64` for `arm64-v8a` to exercise AWM
 against the native framebuffer fixture.
 
-The ARMv7 build uses classic Dis. The ARM64 build uses the checked native64 AWM
-profile. The APKs target Android 5.0 (API 21) or later and use `/sdcard/Inferno`.
+The ARMv7 build uses classic Dis and starts `wm/awm` with the original
+`wm/atoolbar`, including its Shell and Debugger menu entries. At startup it maps
+earlier bundled panel defaults to `wm/awm` without rewriting `cmd_line.txt`.
+The ARM64 build uses the checked native64 AWM profile with the compatibility
+panel. The APKs target Android 5.0 (API 21) or later and use `/sdcard/Inferno`.
 Bundled provisioning fills in missing files and preserves existing files.
 Grant the test app storage access on the device before launching AWM.
 
