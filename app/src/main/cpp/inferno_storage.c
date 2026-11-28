@@ -31,6 +31,8 @@ static const char *runtimefiles[] = { // Minimum phone desktop entry points, not
 	"dis/wm/awmpanel-keyboard.dis",
 	"dis/wm/awmpanel-history.dis",
 	"dis/wm/awmsh-history.dis",
+	"dis/wm/awmpanel-jobs.dis",
+	"dis/wm/awmsh-jobs.dis",
 	"dis/wm/awmcalc.dis",
 	"dis/wm/awmfiles.dis",
 	"dis/wm/help.dis",
